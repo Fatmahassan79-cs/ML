@@ -171,7 +171,7 @@ Age,Gender,Education Level,Job Title,Years of Experience,Salary,Age_Group,Experi
 34.0,Male,Master's,Senior Software Engineer,9.0,105000.0,Early Career,Mid Level
 50.0,Female,Master's,Director of Finance,20.0,180000.0,Senior,Senior
 29.0,Male,Bachelor's,Junior Marketing Coordinator,2.0,40000.0,Early Career,Entry Level
-36.0,Male,Bachelor's,Director of Marketing,9.0,95000.0,Mid Career,Mid Level
+36.0,Male,Bachelor's,Director of Marketing,9.0,100577.34584450402,Mid Career,Mid Level
 43.0,Male,Bachelor's,Senior Project Manager,16.0,140000.0,Mid Career,Senior
 26.0,Female,Master's,Junior Data Scientist,1.5,45000.0,Early Career,Entry Level
 35.0,Male,Bachelor's,Senior Operations Analyst,7.0,85000.0,Early Career,Mid Level
